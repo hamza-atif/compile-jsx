@@ -197,54 +197,6 @@ basicSetup={{
 }}
 ```
 
-## 🚢 Deployment
-
-### Deploy to Vercel
-
-1. Install Vercel CLI:
-   ```bash
-   npm install -g vercel
-   ```
-
-2. Deploy:
-   ```bash
-   vercel
-   ```
-
-### Deploy to Netlify
-
-1. Install Netlify CLI:
-   ```bash
-   npm install -g netlify-cli
-   ```
-
-2. Build and deploy:
-   ```bash
-   npm run build
-   netlify deploy --prod --dir=dist
-   ```
-
-### Deploy to GitHub Pages
-
-1. Install gh-pages:
-   ```bash
-   npm install --save-dev gh-pages
-   ```
-
-2. Add to `package.json`:
-   ```json
-   "homepage": "https://hamza-atif.github.io/compile-jsx",
-   "scripts": {
-     "predeploy": "npm run build",
-     "deploy": "gh-pages -d dist"
-   }
-   ```
-
-3. Deploy:
-   ```bash
-   npm run deploy
-   ```
-
 ## 🧪 Development
 
 ### Running ESLint
